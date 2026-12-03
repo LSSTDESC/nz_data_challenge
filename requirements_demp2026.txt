@@ -1,0 +1,6 @@
+qp-prob
+tables_io
+h5py
+pyyaml
+torch
+demp2026 @ git+https://github.com/bchsieh/demp2026@v1.0.0
