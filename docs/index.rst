@@ -138,7 +138,7 @@ launched in April 2026 and will conclude in September 2026. The part
 desribed here, the “NZ data challenge”, covering tomography and
 :math:`n(z)` estimation, will focus on assigning objects to tomographic
 bins and estimating the distribution of redshifts in each bin, and will
-launch in September 2026 and conclude in January 2027.
+launch in September 2026 and conclude on Feb. 5th 2027.
 
 Preliminary results for the NZ part of the challenge with a technical
 note summarizing those results to follow shortly thereafter and a
