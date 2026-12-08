@@ -1,0 +1,2 @@
+pz-rail-base
+znn[qp,clustering] @ git+https://github.com/JaimeRZP/znn.git@v26.12
